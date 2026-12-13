@@ -67,7 +67,7 @@
         </aside>
         <div class="bio">
           <p class="lead">I study what <strong>foundation models</strong> learn during pretraining, which representations transfer across tasks, and how post-training reshapes them.</p>
-          <p>My work spans <strong>language, vision, and neural data</strong>. As a co-first author of <a href="https://arxiv.org/abs/2605.07302">a study on parameter-efficient fine-tuning</a>, I helped identify a spectral basis that models reuse across tasks. We used it to adapt DeBERTa by training just <strong>0.2% of its parameters</strong>.</p>
+          <p>My work spans <strong>language, vision, and neural data</strong>. As a co-first author, I helped show that <a href="https://arxiv.org/abs/2605.07302">pretraining builds a reusable spectral basis</a>. Models can adapt to new tasks by changing how strongly they use these directions while keeping the directions themselves stable.</p>
           <p>I’m an MPhil student in <strong>Cognitive Neuroscience</strong> at <strong>The University of Hong Kong</strong>, advised by <a href="https://psychology.hku.hk/people/fan-cao/">Prof. Fan Cao</a>. I’m also a visiting student at <strong>SUSTech</strong>, where I work with <a href="https://www.sustech.edu.cn/en/faculties/liuquanying.html">Prof. Quanying Liu</a>.</p>
           <p>I use EEG to study which features transfer across <strong>individuals, tasks, and brain states</strong>. Can these patterns help us understand how both brains and AI models reuse knowledge?</p>
           <div class="profile-links">
@@ -77,10 +77,10 @@
           </div>
         </div>
       </div>
-      <div class="contact" role="region" aria-label="Contact">
+      <div class="contact" id="contact" role="region" aria-label="Contact">
         <div class="contact-lines">
-          <p><strong>Open to research collaborations.</strong> Reach me at <a id="email" href="mailto:wangyue.hku@connect.hku.hk">wangyue.hku@connect.hku.hk</a>.</p>
-          <p><strong>Questions and ideas welcome.</strong> I’d love to discuss how to choose pretraining data, adapt models efficiently, or test what transfers across people and tasks.</p>
+          <p><strong>I’m seeking research internships in large-scale model pretraining and post-training.</strong> You can reach me at <a id="email" href="mailto:wangyue.hku@connect.hku.hk">wangyue.hku@connect.hku.hk</a>.</p>
+          <p><strong>Open to research collaborations.</strong> I’d love to discuss how to choose pretraining data, adapt models efficiently, or test what transfers across people and tasks.</p>
         </div>
         <button id="copy-email" type="button" hidden><svg class="icon" aria-hidden="true"><use href="#copy"/></svg><span aria-live="polite">Copy email</span></button>
         <p id="email-status" role="status" hidden></p>
@@ -92,19 +92,19 @@
       <div class="highlights">
         <article>
           <h3>
-            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m2 7 10-5 10 5-10 5L2 7Zm0 5 10 5 10-5M2 17l10 5 10-5"/></svg>
-            Pretraining
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 21V3m0 18h18M3 21 18 4m-15 17 17-8M3 21l5-16"/></svg>
+            Pretraining &amp; transfer
           </h3>
-          <p>Across <strong>15 EEG tasks</strong>, I found that adding pretraining data helped most when its distribution closely matched the target task.</p>
-          <a href="#projects">Data scaling experiments <span aria-hidden="true">↓</span></a>
+          <p>What does pretraining contribute beyond initialization? We found that different tasks reuse <strong>the same spectral directions</strong> learned during pretraining.</p>
+          <a href="https://arxiv.org/html/2605.07302v1#S4.F2">Spectral transfer experiments <span aria-hidden="true">↗</span></a>
         </article>
         <article>
           <h3>
-            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3v8m0 5v5M12 3v3m0 5v10M19 3v11m0 5v2"/><circle cx="5" cy="13.5" r="2.5"/><circle cx="12" cy="8.5" r="2.5"/><circle cx="19" cy="16.5" r="2.5"/></svg>
-            Post-training
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m2 7 10-5 10 5-10 5L2 7Zm0 5 10 5 10-5M2 17l10 5 10-5"/></svg>
+            Data scaling
           </h3>
-          <p>Our spectral method trained <strong>0.36M of 184M parameters</strong> in DeBERTa-v3-base. It averaged 86.73 on GLUE, compared with 88.25 for full fine-tuning.</p>
-          <a href="https://arxiv.org/html/2605.07302v1#S4.T1">Fine-tuning results <span aria-hidden="true">↗</span></a>
+          <p>Across <strong>15 EEG tasks</strong>, I found that adding pretraining data helped most when its distribution closely matched the target task.</p>
+          <a href="#projects">Data scaling experiments <span aria-hidden="true">↓</span></a>
         </article>
         <article>
           <h3>
@@ -166,9 +166,9 @@ url = {https://arxiv.org/abs/2608.01898}
           <p class="venue"><cite>arXiv preprint · <time datetime="2026-05">2026</time></cite> <span class="contribution">Co-first author · * Equal contribution</span></p>
           <h3><a href="https://arxiv.org/abs/2605.07302">Pretraining Induces a Reusable Spectral Basis for Downstream Task Adaptation</a></h3>
           <p class="authors">Junjie Yu*, <strong>Yue Wang</strong>*, Zihan Deng*, Yan Zhu, Wenxiao Ma, and Quanying Liu</p>
-          <p class="finding">Across language, vision, EEG, and fMRI models, the leading singular vectors of pretrained weights often stayed stable during fine-tuning. We tested their role by swapping vectors between models and adapting only the spectral coefficients.</p>
+          <p class="finding">Across language, vision, EEG, and fMRI models, the leading singular vectors learned during pretraining often remained stable across tasks. To test whether this basis could support adaptation, we kept those directions fixed and tuned spectral coefficients in DeBERTa-v3-base, training just 0.2% of its parameters.</p>
           <details class="results">
-            <summary>Compare fine-tuning methods on GLUE</summary>
+            <summary>Testing the pretrained basis on GLUE</summary>
             <table>
               <caption>DeBERTa-v3-base · Mean score across eight GLUE tasks</caption>
               <thead>
@@ -239,8 +239,8 @@ doi = {10.1038/s41380-025-02892-7}
       <article class="project">
         <p class="project-meta">Dec 2025 – May 2026 <span>SUSTech</span></p>
         <div>
-          <h3>Which parts of a pretrained model survive fine-tuning?</h3>
-          <p>I tracked how weight matrices changed during fine-tuning and used parameter interventions to test whether the stable directions mattered for performance. In our <a href="https://arxiv.org/html/2605.07302v1#S4">BERT experiments</a>, replacing fine-tuned singular vectors with their pretrained counterparts barely changed performance on MNLI and QNLI.</p>
+          <h3>How can we tell which pretrained directions a model reuses?</h3>
+          <p>I tracked how weight matrices changed during fine-tuning and tested whether the stable directions mattered for performance. In our <a href="https://arxiv.org/html/2605.07302v1#S4.F2">BERT experiments</a>, restoring the original pretrained singular vectors barely changed scores on MNLI and QNLI. Replacing them with random vectors sharply reduced both scores.</p>
         </div>
       </article>
       <article class="project">
