@@ -3,11 +3,11 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Yue Wang · Neuroscience &amp; AI</title>
-  <meta name="description" content="Yue Wang, MPhil student in Cognitive Neuroscience at the University of Hong Kong. I study how EEG foundation models learn representations that transfer across people, tasks, and brain states.">
+  <title>Yue Wang · Foundation Models &amp; NeuroAI</title>
+  <meta name="description" content="Yue Wang at the University of Hong Kong. Research on foundation model pretraining, transfer, and post-training across language, vision, and neural data.">
   <meta name="theme-color" content="#ffffff">
   <link rel="preload" href="assets/source-sans-3.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="style.css?v=3">
+  <link rel="stylesheet" href="style.css?v=4">
   <script src="home.js?v=2" defer></script>
 </head>
 <body id="about">
@@ -54,7 +54,7 @@
     <section class="intro" aria-labelledby="name">
       <div class="profile">
         <div class="identity">
-          <p class="discipline">Neuroscience <span>×</span> AI</p>
+          <p class="discipline">Foundation Models <span>×</span> NeuroAI</p>
           <h1 id="name">Yue Wang</h1>
         </div>
         <aside class="affiliations" aria-label="Affiliations">
@@ -66,29 +66,55 @@
           </div>
         </aside>
         <div class="bio">
-          <p class="lead">In models trained on large-scale neural data, which internal structures encode knowledge that transfers across <strong>individuals, tasks, and brain states</strong>?</p>
+          <p class="lead">I study what <strong>foundation models</strong> learn during pretraining, which representations transfer across tasks, and how post-training reshapes them.</p>
+          <p>My work spans <strong>language, vision, and neural data</strong>. As a co-first author of <a href="https://arxiv.org/abs/2605.07302">a study on parameter-efficient fine-tuning</a>, I helped identify a spectral basis that models reuse across tasks. We used it to adapt DeBERTa by training just <strong>0.2% of its parameters</strong>.</p>
           <p>I’m an MPhil student in <strong>Cognitive Neuroscience</strong> at <strong>The University of Hong Kong</strong>, advised by <a href="https://psychology.hku.hk/people/fan-cao/">Prof. Fan Cao</a>. I’m also a visiting student at <strong>SUSTech</strong>, where I work with <a href="https://www.sustech.edu.cn/en/faculties/liuquanying.html">Prof. Quanying Liu</a>.</p>
-          <p>As a co-first author, I helped identify <a href="https://arxiv.org/abs/2605.07302">a spectral basis that models reuse across tasks</a>. I also tested <a href="#projects">when more pretraining data helps</a> across 15 EEG tasks. I’m now studying how these learned structures remain stable during post-training and how they adapt.</p>
-          <p>My goal is to build more reliable, efficient, and interpretable <strong>EEG foundation models</strong> and to understand how both AI models and the human brain form reusable representations.</p>
+          <p>I use EEG to study which features transfer across <strong>individuals, tasks, and brain states</strong>. Can these patterns help us understand how both brains and AI models reuse knowledge?</p>
           <div class="profile-links">
             <a href="mailto:wangyue.hku@connect.hku.hk"><svg class="icon" aria-hidden="true"><use href="#mail"/></svg>Email</a>
             <a href="https://github.com/AtlasYue"><svg class="icon" aria-hidden="true"><use href="#github"/></svg>GitHub</a>
+            <a class="research-link" href="#research">Research <span aria-hidden="true">↓</span></a>
           </div>
         </div>
       </div>
       <div class="contact" role="region" aria-label="Contact">
         <div class="contact-lines">
           <p><strong>Open to research collaborations.</strong> Reach me at <a id="email" href="mailto:wangyue.hku@connect.hku.hk">wangyue.hku@connect.hku.hk</a>.</p>
-          <p><strong>Questions and ideas welcome.</strong> I’d love to compare EEG models across datasets or explore how fine-tuning changes their representations.</p>
+          <p><strong>Questions and ideas welcome.</strong> I’d love to discuss how to choose pretraining data, adapt models efficiently, or test what transfers across people and tasks.</p>
         </div>
         <button id="copy-email" type="button" hidden><svg class="icon" aria-hidden="true"><use href="#copy"/></svg><span aria-live="polite">Copy email</span></button>
         <p id="email-status" role="status" hidden></p>
       </div>
-      <ul class="interests" aria-label="Research interests">
-        <li>EEG foundation models</li>
-        <li>Representation learning</li>
-        <li>Post-training</li>
-      </ul>
+    </section>
+
+    <section id="research" aria-labelledby="research-title">
+      <div class="section-heading"><h2 id="research-title">Research highlights</h2></div>
+      <div class="highlights">
+        <article>
+          <h3>
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m2 7 10-5 10 5-10 5L2 7Zm0 5 10 5 10-5M2 17l10 5 10-5"/></svg>
+            Pretraining
+          </h3>
+          <p>Across <strong>15 EEG tasks</strong>, I found that adding pretraining data helped most when its distribution closely matched the target task.</p>
+          <a href="#projects">Data scaling experiments <span aria-hidden="true">↓</span></a>
+        </article>
+        <article>
+          <h3>
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3v8m0 5v5M12 3v3m0 5v10M19 3v11m0 5v2"/><circle cx="5" cy="13.5" r="2.5"/><circle cx="12" cy="8.5" r="2.5"/><circle cx="19" cy="16.5" r="2.5"/></svg>
+            Post-training
+          </h3>
+          <p>Our spectral method trained <strong>0.36M of 184M parameters</strong> in DeBERTa-v3-base. It averaged 86.73 on GLUE, compared with 88.25 for full fine-tuning.</p>
+          <a href="https://arxiv.org/html/2605.07302v1#S4.T1">Fine-tuning results <span aria-hidden="true">↗</span></a>
+        </article>
+        <article>
+          <h3>
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M1 12h4l2-5 3 11L14 2l3 19 2-9h4"/></svg>
+            NeuroAI
+          </h3>
+          <p>We balanced the training signal across EEG frequency bands. With linear probing, FAME-1B outperformed prior baselines on <strong>24 of 41 tasks</strong> in OmniEEG-Bench.</p>
+          <a href="https://arxiv.org/html/2608.01898v1#Sx4.T1">EEG benchmark results <span aria-hidden="true">↗</span></a>
+        </article>
+      </div>
     </section>
 
     <section id="publications" aria-labelledby="pub-title">
@@ -113,7 +139,7 @@
           <p class="venue"><cite>arXiv preprint · <time datetime="2026-08">2026</time></cite></p>
           <h3><a href="https://arxiv.org/abs/2608.01898">Understanding and Correcting Low-Frequency Bias in EEG Foundation Model</a></h3>
           <p class="authors">Junjie Yu, Zihan Deng, Jianyu Zhang, Junrong Mu, Jiahui An, Wenxiao Ma, Ziling Lu, <strong>Yue Wang</strong>, Yan Zhu, Kexin Lou, and Quanying Liu</p>
-          <p class="finding">Normalizing each frequency band helps EEG models learn high-frequency details that low-frequency signals can mask.</p>
+          <p class="finding">Low frequencies dominate the reconstruction loss in masked EEG pretraining. Our method, FAME, normalizes targets within each band and weights the bands equally so the model also learns high-frequency detail.</p>
           <div class="resources">
             <a href="https://arxiv.org/abs/2608.01898">arXiv</a>
             <a href="https://doi.org/10.48550/arXiv.2608.01898">DOI</a>
@@ -140,7 +166,23 @@ url = {https://arxiv.org/abs/2608.01898}
           <p class="venue"><cite>arXiv preprint · <time datetime="2026-05">2026</time></cite> <span class="contribution">Co-first author · * Equal contribution</span></p>
           <h3><a href="https://arxiv.org/abs/2605.07302">Pretraining Induces a Reusable Spectral Basis for Downstream Task Adaptation</a></h3>
           <p class="authors">Junjie Yu*, <strong>Yue Wang</strong>*, Zihan Deng*, Yan Zhu, Wenxiao Ma, and Quanying Liu</p>
-          <p class="finding">Fine-tuning preserves the leading singular vectors of pretrained weights, allowing models to reuse the same basis across tasks.</p>
+          <p class="finding">Across language, vision, EEG, and fMRI models, the leading singular vectors of pretrained weights often stayed stable during fine-tuning. We tested their role by swapping vectors between models and adapting only the spectral coefficients.</p>
+          <details class="results">
+            <summary>Compare fine-tuning methods on GLUE</summary>
+            <table>
+              <caption>DeBERTa-v3-base · Mean score across eight GLUE tasks</caption>
+              <thead>
+                <tr><th scope="col">Method</th><th scope="col">Trainable parameters</th><th scope="col">Mean score</th></tr>
+              </thead>
+              <tbody>
+                <tr><th scope="row">Full fine-tuning</th><td>184M</td><td>88.25</td></tr>
+                <tr><th scope="row">LoRA-K</th><td>1.33M</td><td>88.62</td></tr>
+                <tr class="our-method"><th scope="row">Spectral (ours)</th><td>0.36M</td><td>86.73</td></tr>
+                <tr><th scope="row">BitFit</th><td>0.10M</td><td>86.20</td></tr>
+              </tbody>
+            </table>
+            <a href="https://arxiv.org/html/2605.07302v1#S4.T1">Full results in Table 1 ↗</a>
+          </details>
           <div class="resources">
             <a href="https://arxiv.org/abs/2605.07302">arXiv</a>
             <button class="bibtex" type="button" aria-haspopup="dialog" hidden>BibTeX</button>
@@ -190,8 +232,15 @@ doi = {10.1038/s41380-025-02892-7}
       <article class="project">
         <p class="project-meta">Jul – Sep 2026 <span>SUSTech</span></p>
         <div>
-          <h3>When does more EEG pretraining data help?</h3>
-          <p>I trained a 50-million-parameter masked autoencoder and used Wasserstein distance to compare pretraining data with data from 15 downstream tasks. Scaling helped most when the two distributions were close.</p>
+          <h3>When does more pretraining data help?</h3>
+          <p>I pretrained a 50-million-parameter masked autoencoder on progressively larger EEG datasets. For each of 15 downstream tasks, I measured the gap between pretraining and target distributions using Wasserstein distance, then compared that gap with the gains from scaling.</p>
+        </div>
+      </article>
+      <article class="project">
+        <p class="project-meta">Dec 2025 – May 2026 <span>SUSTech</span></p>
+        <div>
+          <h3>Which parts of a pretrained model survive fine-tuning?</h3>
+          <p>I tracked how weight matrices changed during fine-tuning and used parameter interventions to test whether the stable directions mattered for performance. In our <a href="https://arxiv.org/html/2605.07302v1#S4">BERT experiments</a>, replacing fine-tuned singular vectors with their pretrained counterparts barely changed performance on MNLI and QNLI.</p>
         </div>
       </article>
       <article class="project">
