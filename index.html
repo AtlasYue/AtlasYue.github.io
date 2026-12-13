@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Yue Wang · Cognitive Neuroscience &amp; Machine Learning</title>
+  <meta name="description" content="Yue Wang is an MPhil student at the University of Hong Kong studying EEG foundation models, transfer learning and brain dynamics.">
+  <link rel="preload" href="assets/source-sans-3.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="style.css">
+  <script src="home.js" defer></script>
+</head>
+<body id="about">
+  <a class="skip-link" href="#biography">Skip to content</a>
+  <svg class="icons" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="mail" viewBox="0 0 24 24">
+      <rect x="2.5" y="4.5" width="19" height="15" rx="2.5"/>
+      <path d="m3.5 6 8.5 6.5L20.5 6"/>
+    </symbol>
+    <symbol id="close" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
+    <symbol id="copy" viewBox="0 0 24 24">
+      <rect x="8" y="8" width="13" height="13" rx="2.5"/><path d="M15 5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2"/>
+    </symbol>
+  </svg>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="#about">
+        <svg class="wave" viewBox="0 0 40 30" fill="none" aria-hidden="true">
+          <path d="M1 16h6l3-7 4 14 5-21 5 26 5-19 3 7h7" stroke="currentColor" stroke-width="2.45" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        Yue Wang
+      </a>
+      <nav aria-label="Main">
+        <a href="#about" aria-current="location">About</a>
+        <a href="#publications">Publications</a>
+        <a href="#projects">Projects</a>
+      </nav>
+    </div>
+  </header>
+
+  <div class="wrap layout">
+    <aside class="profile" aria-labelledby="name">
+      <img class="harbour" src="assets/harbour.png" width="1254" height="1254" alt="Pixel art of a cat watching a ferry cross Hong Kong’s Victoria Harbour at dusk">
+      <div class="profile-text">
+        <h1 id="name">Yue Wang</h1>
+        <p>MPhil in Cognitive Neuroscience<br>The University of Hong Kong</p>
+        <div class="contact">
+          <a href="mailto:wangyue.hku@connect.hku.hk" title="wangyue.hku@connect.hku.hk">
+            <svg class="icon" aria-hidden="true"><use href="#mail"/></svg>Email
+          </a>
+        </div>
+      </div>
+    </aside>
+
+    <main id="biography">
+      <section class="intro" aria-labelledby="about-title">
+        <h2 id="about-title">About</h2>
+        <p>Hi, I’m Yue! I’m an MPhil student in Cognitive Neuroscience at the University of Hong Kong, advised by <a href="https://psychology.hku.hk/people/fan-cao/">Prof. Fan Cao</a>. I’m also a visiting student at the Southern University of Science and Technology (SUSTech), where I work with <a href="https://www.sustech.edu.cn/en/faculties/liuquanying.html">Prof. Quanying Liu</a>.</p>
+        <p>I study how <strong>EEG foundation models</strong> learn from brain signals, which features transfer across tasks, and how visual processing changes with age in people with <strong>dyslexia</strong>.</p>
+      </section>
+
+      <section id="publications" aria-labelledby="pub-title">
+        <h2 id="pub-title">Selected Publications</h2>
+        <div class="topics" role="group" aria-label="Filter publications by topic" hidden>
+          <button type="button" data-topic="all" aria-pressed="true">All</button>
+          <button type="button" data-topic="eeg" aria-pressed="false" aria-label="EEG Models">EEG<span> Models</span></button>
+          <button type="button" data-topic="transfer" aria-pressed="false" aria-label="Transfer Learning">Transfer<span> Learning</span></button>
+          <button type="button" data-topic="stimulation" aria-pressed="false" aria-label="Brain Stimulation"><span>Brain </span>Stimulation</button>
+        </div>
+        <p class="visually-hidden" id="filter-status" role="status"></p>
+
+        <article class="paper" data-topic="eeg">
+          <a class="figure" href="assets/frequency-bias.png" aria-label="Enlarge the EEG reconstruction comparison" data-caption="Figure 2 · Reconstruction targets in traditional MAE and FAME">
+            <img src="assets/frequency-bias.png" width="952" height="544" alt="Traditional MAE reconstructs the raw signal, while FAME reconstructs normalized frequency bands.">
+          </a>
+          <div class="paper-body">
+            <h3><a href="https://arxiv.org/abs/2608.01898">Understanding and Correcting Low-Frequency Bias in EEG Foundation Model</a></h3>
+            <p class="authors">Junjie Yu, Zihan Deng, Jianyu Zhang, Junrong Mu, Jiahui An, Wenxiao Ma, Ziling Lu, <strong>Yue Wang</strong>, Yan Zhu, Kexin Lou, and Quanying Liu</p>
+            <p class="venue"><cite>arXiv preprint</cite>, <time datetime="2026-08">2026</time></p>
+            <div class="resources">
+              <a href="https://arxiv.org/abs/2608.01898">arXiv</a>
+              <a href="https://doi.org/10.48550/arXiv.2608.01898">DOI</a>
+              <button class="bibtex" type="button" aria-haspopup="dialog" hidden>BibTeX</button>
+            </div>
+          </div>
+          <template class="citation">@misc{yu2026lowfrequency,
+  title = {Understanding and Correcting Low-Frequency Bias in {EEG} Foundation Model},
+  author = {Yu, Junjie and Deng, Zihan and Zhang, Jianyu and Mu, Junrong and An, Jiahui and Ma, Wenxiao and Lu, Ziling and Wang, Yue and Zhu, Yan and Lou, Kexin and Liu, Quanying},
+  year = {2026},
+  eprint = {2608.01898},
+  archivePrefix = {arXiv},
+  doi = {10.48550/arXiv.2608.01898},
+  url = {https://arxiv.org/abs/2608.01898}
+}</template>
+        </article>
+
+        <article class="paper" data-topic="transfer">
+          <a class="figure" href="assets/spectral-original.png" aria-label="Enlarge the spectral basis diagram" data-caption="Figure 1 · How fine-tuning affects spectral directions">
+            <img src="assets/spectral-original.png" width="1862" height="682" alt="Fine-tuning changes some directions, while leading singular vectors remain stable across tasks.">
+          </a>
+          <div class="paper-body">
+            <h3><a href="https://arxiv.org/abs/2605.07302">Pretraining Induces a Reusable Spectral Basis for Downstream Task Adaptation</a></h3>
+            <p class="authors">Junjie Yu*, <strong>Yue Wang</strong>*, Zihan Deng*, Yan Zhu, Wenxiao Ma, and Quanying Liu</p>
+            <p class="venue"><cite>arXiv preprint</cite>, <time datetime="2026-05">2026</time> <span class="contribution">* Equal contribution</span></p>
+            <div class="resources">
+              <a href="https://arxiv.org/abs/2605.07302">arXiv</a>
+              <button class="bibtex" type="button" aria-haspopup="dialog" hidden>BibTeX</button>
+            </div>
+          </div>
+          <template class="citation">@misc{yu2026spectral,
+  title = {Pretraining Induces a Reusable Spectral Basis for Downstream Task Adaptation},
+  author = {Yu, Junjie and Wang, Yue and Deng, Zihan and Zhu, Yan and Ma, Wenxiao and Liu, Quanying},
+  year = {2026},
+  eprint = {2605.07302},
+  archivePrefix = {arXiv},
+  url = {https://arxiv.org/abs/2605.07302}
+}</template>
+        </article>
+
+        <article class="paper" data-topic="stimulation">
+          <a class="figure" href="assets/brain-stimulation.png" aria-label="Enlarge the brain stimulation figure" data-caption="Figure 1 · Brain stimulation, recording sites and electric field estimates">
+            <img src="assets/brain-stimulation.png" width="1998" height="1213" loading="lazy" alt="Electrode placement, recording sites, and estimated electric fields across participants.">
+          </a>
+          <div class="paper-body">
+            <h3><a href="https://pubmed.ncbi.nlm.nih.gov/39833357/">Frequency-specific and state-dependent neural responses to brain stimulation</a></h3>
+            <p class="authors">Huichun Luo, Xiaolai Ye, Hui-Ting Cai, Mo Wang, <strong>Yue Wang</strong>, Qiangqiang Liu, Ying Xu, Ziyu Mao, Yanqing Cai, Jing Hong, Chencheng Zhang, Pengfei Wei, Yong Lu, Quanying Liu, Jiwen Xu, and Ti-Fei Yuan</p>
+            <p class="venue"><cite>Molecular Psychiatry</cite>, <time datetime="2025-07">2025</time> · 30(7), 2880–2890</p>
+            <div class="resources">
+              <a href="https://pubmed.ncbi.nlm.nih.gov/39833357/">PubMed</a>
+              <a href="https://doi.org/10.1038/s41380-025-02892-7">DOI</a>
+              <button class="bibtex" type="button" aria-haspopup="dialog" hidden>BibTeX</button>
+            </div>
+          </div>
+          <template class="citation">@article{luo2025stimulation,
+  title = {Frequency-specific and state-dependent neural responses to brain stimulation},
+  author = {Luo, Huichun and Ye, Xiaolai and Cai, Hui-Ting and Wang, Mo and Wang, Yue and Liu, Qiangqiang and Xu, Ying and Mao, Ziyu and Cai, Yanqing and Hong, Jing and Zhang, Chencheng and Wei, Pengfei and Lu, Yong and Liu, Quanying and Xu, Jiwen and Yuan, Ti-Fei},
+  journal = {Molecular Psychiatry},
+  year = {2025},
+  volume = {30},
+  number = {7},
+  pages = {2880--2890},
+  doi = {10.1038/s41380-025-02892-7}
+}</template>
+        </article>
+      </section>
+
+      <section id="projects" aria-labelledby="projects-title">
+        <h2 id="projects-title">Research Projects</h2>
+        <article class="project">
+          <h3>Task-Dependent Scaling of EEG Pretraining Data</h3>
+          <p class="project-meta">SUSTech · Jul–Sep 2026</p>
+          <p>I tested a masked autoencoder on 15 EEG tasks. Larger pretraining datasets helped most when the downstream data resembled the pretraining data.</p>
+        </article>
+        <article class="project">
+          <h3>Deep Learning-Based Modeling of Brain Dynamics</h3>
+          <p class="project-meta">The University of Hong Kong · Aug 2025–present</p>
+          <p>I use EEG and recurrent neural networks to study how the brain responds to rhythmic visual stimuli and how these responses vary with age and dyslexia.</p>
+        </article>
+        <article class="project">
+          <h3>EEG Denoising and Stability Analysis of Neural Networks</h3>
+          <p class="project-meta">SUSTech · Apr 2023–Jul 2025</p>
+          <p>I tested how a ResNet classifier responded to noise and different preprocessing methods. Excessive denoising reduced EEG decoding performance.</p>
+        </article>
+      </section>
+    </main>
+  </div>
+
+  <footer class="wrap"><span>Yue Wang</span><a href="#about">Back to top</a></footer>
+
+  <dialog id="figure-viewer" aria-labelledby="figure-title">
+    <div class="dialog-header">
+      <h2 id="figure-title"></h2>
+      <button type="button" aria-label="Close figure" class="close"><svg class="icon" aria-hidden="true"><use href="#close"/></svg></button>
+    </div>
+    <img alt="">
+    <a class="full-image">Open full-size image</a>
+  </dialog>
+  <dialog id="citation-viewer" aria-labelledby="citation-title">
+    <div class="dialog-header">
+      <h2 id="citation-title">BibTeX</h2>
+      <button type="button" aria-label="Close citation" class="close"><svg class="icon" aria-hidden="true"><use href="#close"/></svg></button>
+    </div>
+    <pre tabindex="0"></pre>
+    <div class="copy-row">
+      <button class="copy-citation" type="button"><svg class="icon" aria-hidden="true"><use href="#copy"/></svg>Copy BibTeX</button>
+      <span role="status"></span>
+    </div>
+  </dialog>
+</body>
+</html>
