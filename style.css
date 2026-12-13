@@ -25,18 +25,7 @@
 * { box-sizing: border-box; }
 [hidden], .icons, .short-label { display: none !important; }
 body, h1, h2, h3, p, ul { margin: 0; }
-body { background: #fff; position: relative; isolation: isolate; }
-body::before {
-  content: "";
-  position: fixed;
-  z-index: -1;
-  inset: 0;
-  pointer-events: none;
-  background: url("assets/constellations.svg") center top repeat-y;
-  background-size: max(100%, 75rem) auto;
-  mask-image: linear-gradient(to right, #000 4%, #0002 27%, #0002 65%, #000 96%);
-  opacity: .72;
-}
+body { background: #fff; }
 body:has(dialog[open]) { overflow: hidden; }
 button { padding: 0; color: inherit; border: 0; cursor: pointer; font: inherit; background: none; }
 a { color: var(--link); text-decoration: none; text-underline-offset: .2em; }
@@ -525,7 +514,6 @@ pre {
   .hobbies article { gap: 1rem; padding: 1.25rem; }
   .hobby-art { width: 6rem; }
   main > section + section { margin-top: 2.7rem; }
-  body::before { opacity: .32; background-size: 58rem auto; }
 }
 @media (max-width: 38rem) {
   :root { --header-height: 3.55rem; scroll-padding-top: calc(var(--header-height) + 1rem); }
